@@ -48,11 +48,11 @@ body {
 }
 .display-5 {
   font-family: 'Golos Text', sans-serif;
-  font-size: 2.5rem;
+  font-size: 2rem;
   line-height: 1.5;
 }
 .display-5 > .mbr-iconfont {
-  font-size: 3.125rem;
+  font-size: 2.5rem;
 }
 .display-7 {
   font-family: 'Golos Text', sans-serif;
@@ -89,9 +89,9 @@ body {
     line-height: calc( 1.4 * (1.07rem + (1.2 - 1.07) * ((100vw - 20rem) / (48 - 20))));
   }
   .display-5 {
-    font-size: 2rem;
-    font-size: calc( 1.525rem + (2.5 - 1.525) * ((100vw - 20rem) / (48 - 20)));
-    line-height: calc( 1.4 * (1.525rem + (2.5 - 1.525) * ((100vw - 20rem) / (48 - 20))));
+    font-size: 1.6rem;
+    font-size: calc( 1.35rem + (2 - 1.35) * ((100vw - 20rem) / (48 - 20)));
+    line-height: calc( 1.4 * (1.35rem + (2 - 1.35) * ((100vw - 20rem) / (48 - 20))));
   }
   .display-7 {
     font-size: 1.12rem;
@@ -116,9 +116,9 @@ body {
     line-height: calc( 1.4 * (1.07rem + (1.2 - 1.07) * ((100vw - 62rem) / (87 - 62))));
   }
   .display-5 {
-    font-size: 2rem;
-    font-size: calc( 1.525rem + (2.5 - 1.525) * ((100vw - 62rem) / (87 - 62)));
-    line-height: calc( 1.4 * (1.525rem + (2.5 - 1.525) * ((100vw - 62rem) / (87 - 62))));
+    font-size: 1.6rem;
+    font-size: calc( 1.35rem + (2 - 1.35) * ((100vw - 62rem) / (87 - 62)));
+    line-height: calc( 1.4 * (1.35rem + (2 - 1.35) * ((100vw - 62rem) / (87 - 62))));
   }
   .display-7 {
     font-size: 1.12rem;
@@ -1496,26 +1496,57 @@ a {
 .cid-uixThTW1Gc .mbr-section-subtitle,
 .cid-uixThTW1Gc .main-button {
   color: #000000;
+  text-align: left;
 }
-.cid-uixVjYhttF {
-  padding-top: 6rem;
-  padding-bottom: 6rem;
+.cid-vxQs2Zc84g {
+  padding-top: 3rem;
+  padding-bottom: 0rem;
   background-color: #ffffff;
 }
-.cid-uixVjYhttF .mbr-fallback-image.disabled {
-  display: none;
+.cid-vxQs2Zc84g .item-subtitle {
+  line-height: 1.2;
+  color: #232323;
+  text-align: center;
 }
-.cid-uixVjYhttF .mbr-fallback-image {
-  display: block;
-  background-size: cover;
-  background-position: center center;
+.cid-vxQs2Zc84g img,
+.cid-vxQs2Zc84g .item-img {
   width: 100%;
   height: 100%;
-  position: absolute;
-  top: 0;
+  object-fit: cover;
 }
-.cid-uixVjYhttF .row {
-  flex-direction: row-reverse;
+.cid-vxQs2Zc84g .item:focus,
+.cid-vxQs2Zc84g span:focus {
+  outline: none;
+}
+.cid-vxQs2Zc84g .item {
+  margin-bottom: 2rem;
+}
+@media (max-width: 767px) {
+  .cid-vxQs2Zc84g .item {
+    margin-bottom: 1rem;
+  }
+}
+.cid-vxQs2Zc84g .item-wrapper {
+  position: relative;
+  border-radius: 4px;
+  height: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+}
+.cid-vxQs2Zc84g .mbr-section-title {
+  color: #232323;
+}
+.cid-vxQs2Zc84g .mbr-text,
+.cid-vxQs2Zc84g .mbr-section-btn {
+  color: #232323;
+  text-align: center;
+}
+.cid-vxQs2Zc84g .item-title {
+  color: #232323;
+  text-align: center;
+}
+.cid-vxQs2Zc84g .content-head {
+  max-width: 800px;
 }
 .cid-uixIYe3TWy {
   padding-top: 6rem;
@@ -5195,7 +5226,7 @@ a {
 .cid-uiEc4LgpRg {
   padding-top: 6rem;
   padding-bottom: 6rem;
-  background-color: #7787a5;
+  background-color: #edefeb;
 }
 .cid-uiEc4LgpRg .mbr-text {
   color: #000000;
